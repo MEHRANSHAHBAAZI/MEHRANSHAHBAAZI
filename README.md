@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Mehran 👋
 
-<!--
-**MEHRANSHAHBAAZI/MEHRANSHAHBAAZI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Python Developer from Poland.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Learning Backend Development
+- Building applications with Flask and SQLite
+- Interested in APIs and Databases
+
+## Technologies
+
+- Python
+- Flask
+- SQLite
+- SQL
+- Git
+- GitHub
+
+## Projects
+
+### 🚗 Car Store
+Backend application for managing cars.
+
+### 🛒 Online Store
+Simple e-commerce backend project.
+
+### 🎮 Hangman
+Python terminal game.
+
+## Contact
+
+LinkedIn:
+www.linkedin.com/in/mehranshahbazi
